@@ -1,0 +1,6 @@
+@WebProg_Odev_HostAddress = http://localhost:5238
+
+GET {{WebProg_Odev_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
