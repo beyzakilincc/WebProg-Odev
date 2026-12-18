@@ -13,7 +13,8 @@ Her role göre ilgili işlemler gerçekleştiriliyor. Bu şekilde bir düzen sa�
 3. Ekran Görüntüleri:
 <img width="1781" height="816" alt="Ekran görüntüsü 2026-12-16 200953" src="https://github.com/user-attachments/assets/460b581e-99ff-483a-a598-b1a89e5daddd" />
 Müşteri Paneli:
-<img width="1852" height="847" alt="Ekran görüntüsü 2026-12-17 152951" src="https://github.com/user-attachments/assets/d5531a23-eac2-4364-881a-89a896e98c14" />
+<img width="1715" height="867" alt="Ekran görüntüsü 2026-12-18 134517" src="https://github.com/user-attachments/assets/863a9d91-b25d-4c0c-8ace-f847b1fe1190" />
+<img width="1883" height="736" alt="Ekran görüntüsü 2026-12-18 134530" src="https://github.com/user-attachments/assets/81516817-b358-4c31-8d2c-2cb809bd7e93" />
 <img width="1177" height="702" alt="Ekran görüntüsü 2026-12-17 152932" src="https://github.com/user-attachments/assets/f4df7e5d-271f-4d23-b53a-efa6269989c1" />
 <img width="1757" height="837" alt="image" src="https://github.com/user-attachments/assets/dd20d3f0-ccff-4961-a2f8-8d62377f7d76" />
 Klinik Sahibi Paneli:
@@ -32,3 +33,17 @@ Admin Paneli:
 <img width="1670" height="325" alt="Ekran görüntüsü 2026-12-17 153033" src="https://github.com/user-attachments/assets/634b779b-107f-4aa5-bf9f-e9aa58134ebb" />
 <img width="1722" height="510" alt="Ekran görüntüsü 2026-12-17 153100" src="https://github.com/user-attachments/assets/484c9258-e466-4ba7-a665-bbf005a5e639" />
 5. MCP Araçları ve çağırılmalarının ekran görüntüsü:
+<img width="1356" height="542" alt="Ekran görüntüsü 2026-12-18 134210" src="https://github.com/user-attachments/assets/77ce940c-1607-420b-8a7d-2f2d5d6f5cea" />
+  <img width="1425" height="571" alt="Ekran görüntüsü 2026-12-18 134216" src="https://github.com/user-attachments/assets/0bf5f6f2-8d09-42ae-914e-d5913de984f6" />
+  <img width="1230" height="692" alt="Ekran görüntüsü 2026-12-18 134257" src="https://github.com/user-attachments/assets/290ee742-7a87-490e-9bc7-4e8a7d0a776b" />
+  <img width="1325" height="536" alt="Ekran görüntüsü 2026-12-18 134249" src="https://github.com/user-attachments/assets/96ece5ac-1aa5-4235-a5ec-6340089f336b" />
+  <img width="1368" height="576" alt="Ekran görüntüsü 2026-12-18 134317" src="https://github.com/user-attachments/assets/0390de78-5273-426e-97be-d738564a71e9" />
+  <img width="1323" height="590" alt="Ekran görüntüsü 2026-12-18 134313" src="https://github.com/user-attachments/assets/e6da6467-f743-42f3-9ebe-91de6f9ac2a6" />
+
+
+
+
+
+
+
+
