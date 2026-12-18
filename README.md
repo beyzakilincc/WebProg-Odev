@@ -1,6 +1,5 @@
 Web Programlama Proje Ödevi
-B241210381 Beyza Kılınç 1.Öğretim B Grubu
-•	GitHub bağlantısı
+B241210381 Beyza Kılınç 1.Öğretim B Grubu https://github.com/beyzakilincc/WebProg-Odev.git
 1. Projenin Tanıtımı:
 Projeyi .NET 10, ASP.NET Core MVC ve Web API, Entity Framework Core, Identity, PostgreSQL ve Bootstrap 5 kullanarak yaptım. 
 Temel amacım veteriner kliniğindeki randevu, hekim, evcil hayvan aşı/muayene takibi ve ciro süreçlerini tek yerde toplamak. 
